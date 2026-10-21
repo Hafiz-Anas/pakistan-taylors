@@ -1,0 +1,566 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Pakistan Tailors & Cloth House | Men’s Fabrics & Tailoring in Gakhar Mandi</title>
+<meta name="description" content="Premium men’s unstitched fabrics and shalwar kameez stitching to your measurements. Visit Pakistan Tailors & Cloth House in Gakhar Mandi or order on WhatsApp.">
+<meta name="theme-color" content="#123D31">
+<meta property="og:title" content="Pakistan Tailors & Cloth House">
+<meta property="og:description" content="Premium men’s fabrics. Quality tailoring. Timeless style. Gakhar Mandi, Punjab.">
+<meta property="og:image" content="images/hero-fabrics.webp">
+<link rel="icon" type="image/png" href="images/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --forest:#123D31; --forest-deep:#0D2E25; --gold:#C5A45D; --gold-ink:#8C6F2E;
+  --ivory:#F7F4EC; --charcoal:#252A28;
+  --bg:#F7F4EC; --surface:#FFFDF8; --ink:#252A28; --muted:#444A47; --line:#E2DACA;
+  --on-forest:#F7F4EC; --on-forest-muted:#DCE4DF;
+  --wa:#1FA855;
+  --serif:"Playfair Display", Georgia, "Times New Roman", serif;
+  --sans:"Inter", "Segoe UI", Roboto, system-ui, -apple-system, sans-serif;
+  --wrap:1180px;
+  color-scheme:light;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#0F1D18; --surface:#15261F; --ink:#EDE8DC; --muted:#C2CAC5; --line:#2A3D35;
+    --gold-ink:#D4B670; --forest-deep:#0A231C;
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0F1D18; --surface:#15261F; --ink:#EDE8DC; --muted:#C2CAC5; --line:#2A3D35;
+  --gold-ink:#D4B670; --forest-deep:#0A231C;
+  color-scheme:dark;
+}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-behavior:smooth;scroll-padding-top:calc(76px + env(safe-area-inset-top,0px));-webkit-text-size-adjust:100%}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:1.0625rem;line-height:1.6;-webkit-font-smoothing:antialiased}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:2px}
+.wrap{width:min(var(--wrap),100% - 2.5rem);margin-inline:auto}
+h1,h2,h3{font-family:var(--serif);font-weight:600;line-height:1.08;margin:0;letter-spacing:-.01em}
+h2{font-size:clamp(2rem,4.6vw,3.25rem)}
+p{margin:0}
+.lede{color:var(--muted);max-width:56ch;margin-top:1rem}
+
+/* stitch rule: the tailoring motif */
+.stitch{height:2px;background:repeating-linear-gradient(90deg,var(--gold) 0 10px,transparent 10px 18px);opacity:.8}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;gap:.6rem;font:500 1rem/1 var(--sans);text-decoration:none;padding:1rem 1.4rem;border-radius:3px;border:1px solid transparent;cursor:pointer;transition:background-color .2s,color .2s,border-color .2s}
+.btn svg{width:1.15em;height:1.15em;flex:none}
+.btn-gold{background:var(--gold);color:#16261F}
+.btn-gold:hover{background:#D3B46E}
+.btn-line{border-color:rgba(247,244,236,.45);color:var(--on-forest)}
+.btn-line:hover{border-color:var(--gold);color:var(--gold)}
+.btn-forest{background:var(--forest);color:var(--ivory)}
+.btn-forest:hover{background:#1A5242}
+:root[data-theme="dark"] .btn-forest{background:var(--gold);color:#16261F}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .btn-forest{background:var(--gold);color:#16261F}}
+
+/* header */
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:60;background:var(--bg)}
+.site-header{position:sticky;top:env(safe-area-inset-top,0px);z-index:50;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:saturate(140%) blur(10px);-webkit-backdrop-filter:saturate(140%) blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;height:72px}
+.brand{display:flex;align-items:center;gap:.75rem;text-decoration:none;min-width:0}
+.brand-plate{background:var(--ivory);border-radius:4px;padding:5px 7px;display:grid;place-items:center;flex:none}
+.brand-plate img{height:34px;width:auto}
+.brand-name{font-family:var(--serif);font-size:1.12rem;line-height:1.2;font-weight:600}
+.brand-name small{display:block;font-family:var(--sans);font-size:.78rem;color:var(--muted);font-weight:400;letter-spacing:.01em}
+.nav-links{display:flex;gap:1.75rem;list-style:none;margin:0;padding:0}
+.nav-links a{text-decoration:none;font-size:.98rem;color:var(--muted);transition:color .2s}
+.nav-links a:hover{color:var(--ink)}
+.nav-cta{padding:.75rem 1.1rem;font-size:.95rem}
+.menu-btn{display:none;background:none;border:1px solid var(--line);border-radius:3px;width:44px;height:44px;color:var(--ink);cursor:pointer}
+.menu-btn svg{width:22px;height:22px}
+@media (max-width:940px){
+  .brand-name{font-size:1rem}
+  .nav-links,.nav-cta{display:none}
+  .menu-btn{display:grid;place-items:center}
+}
+.mobile-menu{display:none;border-top:1px solid var(--line);background:var(--bg)}
+.mobile-menu.open{display:block}
+.mobile-menu ul{list-style:none;margin:0;padding:.5rem 0 1.25rem}
+.mobile-menu a{display:block;padding:.85rem 0;text-decoration:none;font-family:var(--serif);font-size:1.35rem;border-bottom:1px solid var(--line)}
+.mobile-menu .btn{margin-top:1.1rem;width:100%;justify-content:center}
+
+/* hero */
+.hero{background:var(--forest);color:var(--on-forest);position:relative;overflow:hidden}
+:root[data-theme="dark"] .hero{background:var(--forest-deep)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .hero{background:var(--forest-deep)}}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:3.5rem;align-items:center;padding-block:clamp(3rem,7vw,6rem);position:relative;z-index:1}
+.hero-logo{background:var(--ivory);border-radius:4px;display:inline-block;padding:14px 18px;margin-bottom:2rem}
+.hero-logo img{width:170px;height:auto}
+.hero h1{font-size:clamp(2.3rem,5.4vw,4.1rem);font-weight:600;line-height:1.1}
+.hero h1 span{display:block}
+.hero h1 span+span{color:var(--gold);font-weight:500}
+.hero p.sub{margin-top:1.5rem;color:var(--on-forest-muted);max-width:44ch;font-size:1.1rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.85rem;margin-top:2.25rem}
+.hero-figure{position:relative;margin:0;justify-self:end;width:100%;max-width:470px}
+.hero-figure img{width:100%;aspect-ratio:896/955;object-fit:cover;border-radius:2px}
+.hero-figure::after{content:"";position:absolute;inset:12px;border:1.5px dashed rgba(197,164,93,.75);border-radius:1px;pointer-events:none}
+.hero-figure figcaption{position:absolute;left:-1.25rem;bottom:2rem;background:var(--ivory);color:var(--charcoal);padding:.85rem 1.1rem;font-size:.92rem;line-height:1.35;border-radius:2px;box-shadow:0 10px 30px rgba(0,0,0,.25);max-width:220px}
+.hero-figure figcaption strong{display:block;font-family:var(--serif);font-size:1.15rem;font-weight:600}
+.thread{position:absolute;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
+.thread path{fill:none;stroke:var(--gold);stroke-width:1.4;opacity:.55;stroke-dasharray:2600;stroke-dashoffset:2600;animation:sew 3.2s .3s cubic-bezier(.6,.1,.3,1) forwards}
+@keyframes sew{to{stroke-dashoffset:0}}
+.hero-facts{border-top:1px solid rgba(247,244,236,.14);position:relative;z-index:1}
+.hero-facts ul{display:grid;grid-template-columns:repeat(3,1fr);list-style:none;margin-block:0;padding:0}
+.hero-facts li{padding:1.4rem 0;display:flex;gap:.8rem;align-items:center;color:var(--on-forest-muted);font-size:.98rem}
+.hero-facts li+li{padding-left:1.5rem;border-left:1px solid rgba(247,244,236,.14)}
+.hero-facts svg{width:26px;height:26px;color:var(--gold);flex:none}
+.hero-facts b{color:var(--on-forest);font-weight:500;display:block}
+@media (max-width:860px){
+  .hero-grid{grid-template-columns:1fr;gap:0;width:100%;padding-inline:1.25rem;min-height:min(86svh,720px);align-content:end;padding-block:7rem 2.5rem!important}
+  .hero-grid>div{position:relative;z-index:2}
+  .hero-figure{position:absolute;inset:0;max-width:none;z-index:0}
+  .hero-figure img{width:100%;height:100%;aspect-ratio:auto;object-position:50% 35%;border-radius:0}
+  .hero-figure::after{inset:0;border:0;border-radius:0;background:linear-gradient(180deg,rgba(18,61,49,.18) 0%,rgba(18,61,49,.5) 38%,rgba(18,61,49,.92) 72%,#123D31 100%)}
+  .hero-figure figcaption{left:1.25rem;right:auto;top:1.25rem;bottom:auto;z-index:2;font-size:.9rem;padding:.6rem .85rem;background:rgba(247,244,236,.94)}
+  .hero-figure figcaption strong{font-size:1rem}
+  .hero h1{text-shadow:0 2px 18px rgba(0,0,0,.25)}
+  .thread{display:none}
+  .hero-logo{display:none}
+  .hero-facts ul{grid-template-columns:1fr}
+  .hero-facts li+li{padding-left:0;border-left:0;border-top:1px solid rgba(247,244,236,.14)}
+  .hero-facts li{padding:1rem 0}
+}
+@media (max-width:480px){.hero-actions .btn{flex:1 1 100%;justify-content:center}}
+
+/* sections */
+section{padding-block:clamp(4rem,9vw,7.5rem)}
+.sec-head{display:grid;grid-template-columns:1fr auto;gap:2rem;align-items:end;margin-bottom:clamp(2rem,4vw,3.25rem)}
+@media (max-width:760px){.sec-head{grid-template-columns:1fr}}
+.note{font-size:1rem;color:var(--muted);max-width:34ch}
+
+/* collection */
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(1.25rem,2.5vw,2rem)}
+.item{display:flex;flex-direction:column;background:var(--surface);border:1px solid var(--line);border-radius:3px;overflow:hidden}
+.item-media{position:relative;overflow:hidden;background:#E9E3D6}
+.item-media img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 20%;transition:transform .6s ease}
+.item:hover .item-media img{transform:scale(1.03)}
+.tag{position:absolute;top:14px;left:14px;background:var(--forest);color:var(--ivory);font-size:.85rem;font-weight:500;padding:.35rem .65rem;border-radius:2px}
+.item-body{padding:1.25rem 1.35rem 1.4rem;display:flex;flex-direction:column;gap:.45rem;flex:1}
+.item h3{font-size:1.45rem}
+.item p{color:var(--muted);font-size:.97rem}
+.item-foot{margin-top:auto;padding-top:1rem;display:flex;align-items:center;justify-content:space-between;gap:1rem;border-top:1px dashed var(--line)}
+.price{font-family:var(--serif);font-size:1.35rem;font-weight:600;color:var(--gold-ink)}
+.price.ask{font-family:var(--sans);font-size:.95rem;font-weight:500;color:var(--muted)}
+.wa-link{display:inline-flex;align-items:center;gap:.45rem;text-decoration:none;font-weight:500;font-size:.95rem;color:var(--ink);padding:.6rem .85rem;border:1px solid var(--line);border-radius:3px;transition:border-color .2s,background-color .2s}
+.wa-link svg{width:18px;height:18px;color:var(--wa)}
+.wa-link:hover{border-color:var(--wa);background:color-mix(in srgb,var(--wa) 8%,transparent)}
+.item.wide{grid-column:span 2}
+.item.wide .item-media img{aspect-ratio:auto;height:100%;min-height:100%;object-position:50% 88%}
+.item.wide{flex-direction:row}
+.item.wide .item-media{flex:1.35}
+.item.wide .item-body{flex:1;justify-content:center}
+.item.wide .item-foot{margin-top:1.25rem}
+@media (max-width:900px){
+  .grid{grid-template-columns:repeat(2,1fr)}
+  .item.wide{grid-column:span 2}
+}
+@media (max-width:600px){
+  .grid{grid-template-columns:1fr}
+  .item.wide{grid-column:auto;flex-direction:column}
+  .item.wide .item-media img{aspect-ratio:4/3;height:auto;min-height:0}
+  .item-media img{aspect-ratio:1/1}
+}
+
+/* stitching styles */
+.styles{background:var(--surface);border-block:1px solid var(--line)}
+.rail{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(260px,31%);gap:1.25rem;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:1.25rem;scrollbar-width:thin;scrollbar-color:var(--gold) transparent;overscroll-behavior-x:contain}
+.rail::-webkit-scrollbar{height:6px}
+.rail::-webkit-scrollbar-thumb{background:var(--gold);border-radius:3px}
+.style-card{scroll-snap-align:start;margin:0}
+.style-card img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:2px}
+.style-card figcaption{display:flex;flex-direction:column;align-items:flex-start;gap:.4rem;padding-top:.9rem}
+.style-card h3{font-size:1.25rem}
+.style-card a{font-size:1rem;font-weight:500;color:var(--gold-ink);text-decoration:none;white-space:nowrap;border-bottom:1px solid currentColor;padding-bottom:1px}
+.rail-hint{display:flex;gap:.5rem}
+.rail-btn{width:46px;height:46px;border-radius:50%;border:1px solid var(--line);background:var(--bg);color:var(--ink);display:grid;place-items:center;cursor:pointer;transition:border-color .2s}
+.rail-btn:hover{border-color:var(--gold)}
+.rail-btn svg{width:18px;height:18px}
+@media (max-width:760px){.rail{grid-auto-columns:82%}.rail-hint{display:none}}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:2rem;list-style:none;margin:0;padding:0;counter-reset:s}
+.steps li{counter-increment:s;padding-top:1.5rem;position:relative}
+.steps li::before{content:counter(s);font-family:var(--serif);font-size:3.4rem;line-height:1;color:var(--gold);display:block;margin-bottom:1rem}
+.steps h3{font-size:1.45rem;margin-bottom:.5rem}
+.steps p{color:var(--muted)}
+.steps-rule{margin-bottom:.5rem}
+@media (max-width:760px){.steps{grid-template-columns:1fr;gap:1rem}.steps li::before{font-size:2.8rem}}
+
+/* about */
+.about-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(2rem,5vw,4.5rem);align-items:start}
+.owner{margin:0;position:sticky;top:100px}
+.owner img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:2px}
+.owner figcaption{margin-top:1rem;display:flex;justify-content:space-between;gap:1rem;align-items:baseline;border-top:1px solid var(--line);padding-top:.85rem}
+.owner figcaption strong{font-family:var(--serif);font-size:1.3rem;font-weight:500}
+.owner figcaption span{color:var(--muted);font-size:1rem}
+.about-copy p{max-width:58ch;margin-top:1.15rem;color:var(--muted);font-size:1.08rem}
+.about-copy p:first-of-type{color:var(--ink);font-family:var(--serif);font-size:clamp(1.3rem,2.3vw,1.65rem);line-height:1.4}
+.shop{margin:2.5rem 0 0}
+.shop img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:2px}
+.shop figcaption{font-size:.92rem;color:var(--muted);margin-top:.7rem}
+@media (max-width:820px){.about-grid{grid-template-columns:1fr}.owner{position:static;max-width:420px}}
+
+/* contact */
+.contact{background:var(--forest);color:var(--on-forest)}
+:root[data-theme="dark"] .contact{background:var(--forest-deep)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .contact{background:var(--forest-deep)}}
+.contact .lede{color:var(--on-forest-muted)}
+.contact-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:clamp(2rem,5vw,4rem);align-items:stretch;margin-top:clamp(2rem,4vw,3rem)}
+.channels{list-style:none;margin:0;padding:0;border-top:1px solid rgba(247,244,236,.16)}
+.channels li{border-bottom:1px solid rgba(247,244,236,.16)}
+.channels a,.channels div{display:grid;grid-template-columns:44px 1fr auto;gap:1rem;align-items:center;padding:1.15rem 0;text-decoration:none}
+.channels .ic{width:44px;height:44px;border-radius:50%;border:1px solid rgba(197,164,93,.55);display:grid;place-items:center;color:var(--gold)}
+.channels .ic svg{width:20px;height:20px}
+.channels small{display:block;color:var(--on-forest-muted);font-size:.92rem}
+.channels b{font-weight:500;font-size:1.08rem;word-break:break-word}
+.channels .go{color:var(--gold);font-size:.9rem;white-space:nowrap}
+.channels a:hover b{color:var(--gold)}
+.contact .btn-gold{margin-top:2rem}
+.map{position:relative;border-radius:3px;overflow:hidden;background:#EFE9DC;min-height:420px;display:flex;flex-direction:column}
+.map svg.mapart{width:100%;height:100%;flex:1;display:block}
+.map-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;background:var(--ivory);color:var(--charcoal);padding:1rem 1.15rem;border-top:1px solid #DDD3BF}
+.map-bar b{font-family:var(--serif);font-weight:600;font-size:1.1rem;display:block}
+.map-bar span{font-size:.95rem;color:#444A47}
+.map-bar a{flex:none;background:var(--forest);color:var(--ivory);text-decoration:none;font-size:.92rem;padding:.7rem 1rem;border-radius:3px}
+.map-bar a:hover{background:#1A5242}
+.pin-pulse{transform-origin:center;transform-box:fill-box;animation:pulse 2.4s ease-out infinite}
+@keyframes pulse{0%{opacity:.55;transform:scale(.6)}100%{opacity:0;transform:scale(2.2)}}
+@media (max-width:860px){.contact-grid{grid-template-columns:1fr}.map{min-height:0}.map svg.mapart{height:320px;flex:none}}
+@media (max-width:420px){.map-bar{flex-direction:column;align-items:flex-start}}
+
+/* footer */
+footer{padding:3rem 0 6rem;border-top:1px solid var(--line)}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:1.5rem}
+.foot-logo{background:var(--ivory);border-radius:4px;padding:10px 14px;display:inline-block}
+.foot-logo img{width:130px}
+.foot nav{display:flex;flex-wrap:wrap;gap:1.25rem}
+.foot nav a{color:var(--muted);text-decoration:none;font-size:.95rem}
+.foot nav a:hover{color:var(--ink)}
+.copy{color:var(--muted);font-size:.95rem;margin-top:2rem}
+@media (min-width:761px){footer{padding-bottom:3rem}}
+
+/* floating whatsapp */
+.fab{position:fixed;right:max(1rem,env(safe-area-inset-right,0px));bottom:calc(1rem + env(safe-area-inset-bottom,0px));z-index:70;display:flex;align-items:center;gap:.55rem;background:var(--wa);color:#fff;text-decoration:none;font-weight:500;padding:.85rem 1.15rem .85rem 1rem;border-radius:999px;box-shadow:0 10px 28px rgba(0,0,0,.25);transition:transform .2s}
+.fab:hover{transform:translateY(-2px)}
+.fab svg{width:22px;height:22px}
+@media (max-width:480px){.fab span{display:none}.fab{padding:.95rem}}
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap nav">
+    <a class="brand" href="#top" aria-label="Pakistan Tailors & Cloth House, back to top">
+      <span class="brand-plate"><img src="images/logo-mark.webp" alt="" width="240" height="160"></span>
+      <span class="brand-name">Pakistan Tailors &amp; Cloth House</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#fabrics">Fabrics</a></li>
+      <li><a href="#stitching">Stitching</a></li>
+      <li><a href="#how">How it works</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button class="menu-btn" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h10"/></svg>
+    </button>
+  </div>
+  <div class="mobile-menu" id="mobile-menu">
+    <div class="wrap">
+      <ul>
+        <li><a href="#fabrics">Fabrics</a></li>
+        <li><a href="#stitching">Stitching</a></li>
+        <li><a href="#how">How it works</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- HERO -->
+<div class="hero">
+  <svg class="thread" viewBox="0 0 1440 760" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M-40 610 C 180 520, 300 700, 520 600 S 820 300, 1010 360 S 1300 520, 1480 180"/>
+  </svg>
+  <div class="wrap hero-grid">
+    <div>
+      <div class="hero-logo"><img src="images/logo.webp" alt="Pakistan Tailors & Cloth House logo" width="720" height="559"></div>
+      <h1><span>Premium Men’s Fabrics.</span><span>Quality Tailoring. Timeless Style.</span></h1>
+      <p class="sub">Choose your fabric in the shop or on WhatsApp, and we’ll stitch it to your measurements so it fits the way it should.</p>
+      <div class="hero-actions">
+        <a class="btn btn-gold" data-wa="Assalam o Alaikum! I’d like to place an order." href="#">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg>Order on WhatsApp</a>
+        <a class="btn btn-line" href="#fabrics">See the fabrics</a>
+      </div>
+    </div>
+    <figure class="hero-figure">
+      <img src="images/hero-fabrics.webp" alt="Beige, charcoal and brown suiting fabrics draped over a wooden counter" width="896" height="955" fetchpriority="high">
+      <figcaption><strong>Unstitched from Rs 3,000</strong>Stitching available on every fabric</figcaption>
+    </figure>
+  </div>
+  <div class="hero-facts">
+    <ul class="wrap">
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M4 6.5h13a3 3 0 0 1 0 6H7a3 3 0 0 0 0 6h13"/><path d="M4 6.5v12"/></svg><span><b>Unstitched suit fabric</b>Branded and plain shades</span></li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><circle cx="6" cy="17" r="2.5"/><circle cx="6" cy="7" r="2.5"/><path d="M8 8.5 20 18M8 15.5 20 6"/></svg><span><b>Stitched to your size</b>Shalwar kameez and kurta</span></li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.4"/></svg><span><b>Shop in Gakhar Mandi</b>Visit us or order by message</span></li>
+    </ul>
+  </div>
+</div>
+
+<!-- FABRICS -->
+<section id="fabrics">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <h2>Fabrics in the shop</h2>
+        <p class="lede">A selection from the counter. Tap any fabric to ask about colours and availability on WhatsApp.</p>
+      </div>
+      <p class="note">Prices shown are for unstitched fabric. Stitching is charged separately.</p>
+    </div>
+    <div class="grid" id="fabric-grid"></div>
+  </div>
+</section>
+
+<!-- STITCHING -->
+<section class="styles" id="stitching">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <h2>Stitching styles</h2>
+        <p class="lede">Pick a collar and finish, or bring a design you like. Every suit is cut to your own measurements.</p>
+      </div>
+      <div class="rail-hint">
+        <button class="rail-btn" data-dir="-1" aria-label="Previous styles"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M15 5 8 12l7 7"/></svg></button>
+        <button class="rail-btn" data-dir="1" aria-label="More styles"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="m9 5 7 7-7 7"/></svg></button>
+      </div>
+    </div>
+    <div class="rail" id="style-rail" tabindex="0" aria-label="Stitching styles"></div>
+  </div>
+</section>
+
+<!-- HOW -->
+<section id="how">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <h2>How ordering works</h2>
+        <p class="lede">Three steps, whether you walk in or message us.</p>
+      </div>
+    </div>
+    <div class="stitch steps-rule" aria-hidden="true"></div>
+    <ol class="steps">
+      <li><h3>Choose your fabric</h3><p>Pick one in the shop, or send us a photo on WhatsApp of the colour or fabric you’re after.</p></li>
+      <li><h3>Give your measurements</h3><p>Get measured at the counter, or send the measurements of a suit that already fits you well.</p></li>
+      <li><h3>Collect your suit</h3><p>We confirm the price and ready date with you before stitching starts, then you collect from the shop.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="styles">
+  <div class="wrap about-grid">
+    <figure class="owner">
+      <img src="images/owner.webp" alt="Muhammad Munir, owner of Pakistan Tailors & Cloth House" width="720" height="900">
+      <figcaption><strong id="owner-name">Muhammad Munir</strong><span>Owner</span></figcaption>
+    </figure>
+    <div class="about-copy">
+      <h2>Cloth and tailoring under one roof</h2>
+      <p>Pakistan Tailors & Cloth House is a men’s cloth and tailoring shop in Gakhar Mandi.</p>
+      <p>Customers come to us for two things: good unstitched fabric, and shalwar kameez stitched properly to their own measurements. Buying both in one place means the person cutting your suit has seen the fabric from the start.</p>
+      <p>Drop in to feel the fabrics in person, or send a message and we’ll share photos and prices on WhatsApp.</p>
+      <figure class="shop">
+        <img src="images/shop.webp" alt="Green storefront of Pakistan Tailors & Cloth House" width="1200" height="900">
+        <figcaption>The shop front in Gakhar Mandi</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <div class="wrap">
+    <h2>Visit or message us</h2>
+    <p class="lede">The quickest way to reach us is WhatsApp. Send the fabric you like and we’ll reply with availability and price.</p>
+    <div class="contact-grid">
+      <div>
+        <ul class="channels">
+          <li><a data-wa="Assalam o Alaikum! I’d like to ask about your fabrics and stitching." href="#">
+            <span class="ic"><svg viewBox="0 0 24 24"><use href="#i-wa"/></svg></span>
+            <span><small>WhatsApp</small><b>0300-6465710</b></span><span class="go">Chat</span></a></li>
+          <li><a href="tel:+923006465710">
+            <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 4h3.5l1.7 4.3-2.1 1.3a11 11 0 0 0 6.3 6.3l1.3-2.1L20 15.5V19a1.5 1.5 0 0 1-1.6 1.5C10.6 20 4 13.4 3.5 5.6A1.5 1.5 0 0 1 5 4Z"/></svg></span>
+            <span><small>Call</small><b>0300-6465710</b></span><span class="go">Call</span></a></li>
+          <li><a href="mailto:pakistantailorsclothhouse@gmail.com">
+            <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="5.5" width="18" height="13" rx="1.5"/><path d="m3.5 7 8.5 6 8.5-6"/></svg></span>
+            <span><small>Email</small><b>pakistantailorsclothhouse@gmail.com</b></span><span class="go">Write</span></a></li>
+          <li><a href="https://www.facebook.com/share/14q2KbQQLPm/" target="_blank" rel="noopener">
+            <span class="ic"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.8 1.4-3.8 3.9v2.3H8v3h2.5V21h3Z"/></svg></span>
+            <span><small>Facebook</small><b>Follow for new arrivals</b></span><span class="go">Open</span></a></li>
+          <li><div>
+            <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.4"/></svg></span>
+            <span><small>Shop</small><b>Gakhar Mandi, Punjab, Pakistan</b></span><span></span></div></li>
+        </ul>
+        <a class="btn btn-gold" data-wa="Assalam o Alaikum! I’d like to place an order." href="#">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg>Order on WhatsApp</a>
+      </div>
+
+      <div class="map">
+        <svg class="mapart" viewBox="0 0 600 420" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Illustrated map of Gakhar Mandi showing the shop location">
+          <rect width="600" height="420" fill="#EFE9DC"/>
+          <!-- fields -->
+          <g fill="#E3EBD9">
+            <rect x="0" y="0" width="150" height="110"/><rect x="460" y="300" width="140" height="120"/>
+            <rect x="470" y="0" width="130" height="90"/><rect x="0" y="320" width="120" height="100"/>
+          </g>
+          <!-- city blocks -->
+          <g fill="#E6DECD">
+            <rect x="170" y="40" width="90" height="70" rx="3"/><rect x="275" y="40" width="70" height="70" rx="3"/>
+            <rect x="360" y="40" width="85" height="70" rx="3"/><rect x="170" y="230" width="90" height="75" rx="3"/>
+            <rect x="275" y="230" width="70" height="75" rx="3"/><rect x="360" y="230" width="85" height="75" rx="3"/>
+            <rect x="170" y="320" width="90" height="70" rx="3"/><rect x="360" y="320" width="85" height="70" rx="3"/>
+            <rect x="40" y="140" width="95" height="60" rx="3"/><rect x="480" y="120" width="90" height="55" rx="3"/>
+          </g>
+          <!-- park -->
+          <rect x="275" y="320" width="70" height="70" rx="3" fill="#D5E2CA"/>
+          <!-- canal -->
+          <path d="M0 395 C 120 380, 200 410, 320 400 S 520 380, 600 392" fill="none" stroke="#C9DCE0" stroke-width="10"/>
+          <!-- railway -->
+          <path d="M0 212 L600 196" stroke="#9AA19C" stroke-width="3"/>
+          <path d="M0 212 L600 196" stroke="#EFE9DC" stroke-width="1.5" stroke-dasharray="6 8"/>
+          <!-- streets -->
+          <g stroke="#FFFFFF" stroke-width="9" stroke-linecap="round" fill="none">
+            <path d="M265 0 V420"/><path d="M352 0 V420"/><path d="M160 125 H600"/><path d="M160 312 H460"/><path d="M160 20 V420"/><path d="M452 20 V420"/>
+          </g>
+          <!-- GT road -->
+          <path d="M0 160 C 180 150, 320 172, 600 140" stroke="#E2C88E" stroke-width="16" fill="none" stroke-linecap="round"/>
+          <path d="M0 160 C 180 150, 320 172, 600 140" stroke="#F3E2B8" stroke-width="9" fill="none" stroke-linecap="round"/>
+          <!-- labels -->
+          <g font-family="Inter, sans-serif" fill="#4A4F4C" font-size="17" font-weight="500">
+            <text x="16" y="140">G.T. Road</text>
+            <text x="470" y="188" transform="rotate(-1.5 470 188)">Railway</text>
+            <text x="290" y="362" fill="#4C6B45">Park</text>
+          </g>
+          <text x="300" y="98" text-anchor="middle" font-family="Playfair Display, Georgia, serif" font-size="28" font-weight="700" fill="#123D31">Gakhar Mandi</text>
+          <!-- pin -->
+          <g transform="translate(308 268)">
+            <circle class="pin-pulse" r="22" fill="#C5A45D"/>
+            <path d="M0 0c-14-15-20-24-20-33a20 20 0 0 1 40 0c0 9-6 18-20 33Z" fill="#123D31" stroke="#C5A45D" stroke-width="2"/>
+            <circle cy="-33" r="7" fill="#C5A45D"/>
+          </g>
+          <g transform="translate(338 232)">
+            <rect width="250" height="42" rx="3" fill="#123D31"/>
+            <text x="12" y="27" font-family="Inter, sans-serif" font-size="15.5" font-weight="500" fill="#F7F4EC">Pakistan Tailors &amp; Cloth House</text>
+          </g>
+        </svg>
+        <div class="map-bar">
+          <div><b>Gakhar Mandi, Punjab</b><span>Illustration only. Ask us on WhatsApp for exact directions.</span></div>
+          <a href="https://www.google.com/maps/search/?api=1&query=Gakhar+Mandi%2C+Punjab%2C+Pakistan" target="_blank" rel="noopener">Open in Google Maps</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <span class="foot-logo"><img src="images/logo.webp" alt="Pakistan Tailors & Cloth House" width="720" height="559"></span>
+      <nav aria-label="Footer">
+        <a href="#fabrics">Fabrics</a><a href="#stitching">Stitching</a><a href="#how">How it works</a><a href="#about">About</a><a href="#contact">Contact</a>
+      </nav>
+    </div>
+    <p class="copy">© <span id="yr">2026</span> Pakistan Tailors & Cloth House, Gakhar Mandi. Men’s fabrics and tailoring.</p>
+  </div>
+</footer>
+
+<a class="fab" data-wa="Assalam o Alaikum! I’d like to ask about your fabrics and stitching." href="#" aria-label="Chat on WhatsApp">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg><span>Chat with us</span></a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.2a9.7 9.7 0 0 0-8.4 14.6L2.3 21.7l5-1.3A9.7 9.7 0 1 0 12 2.2Zm0 17.7a8 8 0 0 1-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1 1 12 19.9Zm4.4-6c-.2-.1-1.4-.7-1.7-.8-.2-.1-.4-.1-.5.1l-.8 1c-.1.2-.3.2-.5.1a6.6 6.6 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.5-.4h-.5a.9.9 0 0 0-.6.3 2.7 2.7 0 0 0-.9 2c0 1.2.9 2.4 1 2.5.1.2 1.7 2.7 4.2 3.8 1.6.7 2.2.7 3 .6.5-.1 1.4-.6 1.6-1.1.2-.6.2-1 .1-1.1l-.5-.3Z"/></symbol>
+</svg>
+
+<script>
+/* ===== Edit your details here ===== */
+const WHATSAPP = "923006465710";      // verify this number is active on WhatsApp before launch
+const OWNER_NAME = "Muhammad Munir";
+
+const FABRICS = [
+  { name:"Grace Safaari, white", desc:"Original Grace Safaari with a smooth, fine weave. Comfortable in every season.", price:"Rs 3,000", img:"images/grace-safaari-white.webp", alt:"Man wearing a white Grace Safaari shalwar kameez", tag:"Branded" },
+  { name:"Olive green", desc:"A soft, breathable weave in a deep olive that holds its colour.", price:"Rs 3,000", img:"images/olive-unstitched.webp", alt:"Man wearing an olive green shalwar kameez" },
+  { name:"Cream speckled", desc:"Cream base with a fine speckled texture, easy to dress up or down.", price:"Rs 3,000", img:"images/cream-unstitched.webp", alt:"Man wearing a cream speckled shalwar kameez" },
+  { name:"Areesha, navy", desc:"Deep navy from Areesha Fabrics, a rich colour for formal kameez.", price:"", img:"images/areesha-navy.webp", alt:"Rolls of Grace white and Areesha navy fabric", tag:"Branded", pos:"50% 50%" },
+  { name:"Charcoal and black textures", desc:"Dark textured fabrics for formal kameez, from deep black to mid charcoal.", price:"", img:"images/textures.webp", alt:"Folded charcoal, black and grey kameez on a wooden counter", pos:"50% 60%" },
+  { name:"Seasonal colour range", desc:"Sea green, mustard and silver grey suit pieces, packed and ready to stitch.", price:"", img:"images/seasonal-range.webp", alt:"Packed unstitched suit pieces in sea green, mustard and grey", pos:"50% 50%" }
+];
+
+const STYLES = [
+  { name:"White band collar", img:"images/style-white-band.webp" },
+  { name:"Charcoal club collar", img:"images/style-charcoal-club.webp" },
+  { name:"Ivory, embroidered collar", img:"images/style-ivory-embroidered.webp" },
+  { name:"Bottle green band collar", img:"images/style-green-band.webp" },
+  { name:"Navy with contrast piping", img:"images/style-navy-piped.webp" }
+];
+/* ================================== */
+
+const wa = msg => `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(msg)}`;
+const esc = s => s.replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const waIcon = '<svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg>';
+
+document.getElementById("fabric-grid").innerHTML = FABRICS.map(f => {
+  const msg = `Assalam o Alaikum! I’m interested in "${f.name}"${f.price ? ` (${f.price})` : ""}. Is it available?`;
+  return `<article class="item">
+    <div class="item-media"><img src="${f.img}" alt="${esc(f.alt)}"${f.pos ? ` style="object-position:${f.pos}"` : ""}>${f.tag ? `<span class="tag">${f.tag}</span>` : ""}</div>
+    <div class="item-body">
+      <h3>${esc(f.name)}</h3><p>${esc(f.desc)}</p>
+      <div class="item-foot">
+        <span class="price${f.price ? "" : " ask"}">${f.price || "Price on request"}</span>
+        <a class="wa-link" href="${wa(msg)}" target="_blank" rel="noopener">${waIcon}Ask</a>
+      </div>
+    </div></article>`;
+}).join("");
+
+document.getElementById("style-rail").innerHTML = STYLES.map(s => `
+  <figure class="style-card"><img src="${s.img}" alt="${esc(s.name)} shalwar kameez, folded">
+    <figcaption><h3>${esc(s.name)}</h3><a href="${wa(`Assalam o Alaikum! I’d like a suit stitched in the "${s.name}" style.`)}" target="_blank" rel="noopener">Ask about this</a></figcaption>
+  </figure>`).join("");
+
+document.querySelectorAll("[data-wa]").forEach(a => { a.href = wa(a.dataset.wa); a.target = "_blank"; a.rel = "noopener"; });
+
+if (OWNER_NAME) document.getElementById("owner-name").textContent = OWNER_NAME;
+document.getElementById("yr").textContent = new Date().getFullYear();
+
+const rail = document.getElementById("style-rail");
+document.querySelectorAll(".rail-btn").forEach(b => b.addEventListener("click", () => {
+  rail.scrollBy({ left: Number(b.dataset.dir) * rail.clientWidth * 0.8, behavior: "smooth" });
+}));
+
+const menuBtn = document.querySelector(".menu-btn"), menu = document.getElementById("mobile-menu");
+menuBtn.addEventListener("click", () => {
+  const open = menu.classList.toggle("open");
+  menuBtn.setAttribute("aria-expanded", open);
+  menuBtn.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+});
+menu.querySelectorAll("a").forEach(a => a.addEventListener("click", () => { menu.classList.remove("open"); menuBtn.setAttribute("aria-expanded", false); }));
+</script>
+</body>
+</html>
